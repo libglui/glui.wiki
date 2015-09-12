@@ -28,7 +28,7 @@ Features of the GLUI User Interface Library include:
 
 Here's an example GLUI window, showing the different controls. This window is rendered entirely in OpenGL. It therefore looks the same on PCs, Macs, SGIs, and other Unixes, using either SGI's implementation of OpenGL, Microsoft's, or Mesa's.
 
-FIXME put image1.png
+[[image1.png]]
 
 # New in Version 2
 
@@ -44,15 +44,15 @@ GLUI version 2 includes the following new features and controls:
 
 Here is a screenshot (from Windows) showing all the GLUI version 2.0 controls:
 
-FIXME put screen2.png
+[[screen2.png]]
 
 And another screenshot (from X-Windows/Mwm), showing the new features, including GLUI subwindows docked inside the main graphics window.
 
-FIXME put screen3.png
+[[screen3.png]]
 
 This screenshot (from Windows) shows the new widgets in GLUI 2.3, including scrollbars, a list widget, an area text widget, and a simple file browser.
 
-FIXME put screen4.png
+[[screen4.png]]
 
 # License Information
 
